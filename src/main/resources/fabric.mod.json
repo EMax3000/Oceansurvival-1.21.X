@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "oceansurvival",
+	"version": "${version}",
+	"name": "Ocean Survival",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"EMax3000"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/oceansurvival/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.emax3000.oceansurvival.OceanSurvival"
+		],
+		"fabric-datagen": [
+			"org.emax3000.oceansurvival.OceanSurvivalDataGenerator"
+		],
+		"client": [
+			"org.emax3000.oceansurvival.OceanSurvivalClient"
+		]
+	},
+	"mixins": [
+		"oceansurvival.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
