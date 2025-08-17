@@ -1,10 +1,38 @@
 {
   "item.oceansurvival.pink_garnet": "Pink Garnet",
   "item.oceansurvival.raw_pink_garnet": "Raw Pink Garnet",
+  "item.oceansurvival.chisel": "Chisel",
+  "item.oceansurvival.cauliflower": "Cauliflower",
+  "item.oceansurvival.starlight_ashes": "Starlight Ashes",
 
   "block.oceansurvival.pink_garnet_block": "Block of Pink Garnet",
   "block.oceansurvival.raw_pink_garnet_block": "Block of Raw Pink Garnet",
 
+  "block.oceansurvival.pink_garnet_ore": "Pink Garnet Ore",
+  "block.oceansurvival.deepslate_pink_garnet_ore": "Deepslate Pink Garnet Ore",
+
+  "block.oceansurvival.magic_block": "Magic Block",
+
+  "block.oceansurvival.pink_garnet_stairs": "Pink Garnet Stairs",
+  "block.oceansurvival.pink_garnet_slab": "Pink Garnet Slab",
+
+  "block.oceansurvival.pink_garnet_button": "Pink Garnet Button",
+  "block.oceansurvival.pink_garnet_pressure_plate": "Pink Garnet Pressure Plate",
+
+  "block.oceansurvival.pink_garnet_fence": "Pink Garnet Fence",
+  "block.oceansurvival.pink_garnet_fence_gate": "Pink Garnet Fence Gate",
+  "block.oceansurvival.pink_garnet_wall": "Pink Garnet Wall",
+
+  "block.oceansurvival.pink_garnet_door": "Pink Garnet Door",
+  "block.oceansurvival.pink_garnet_trapdoor": "Pink Garnet Trapdoor",
+
+  "block.oceansurvival.pink_garnet_lamp": "Pink Garnet Lamp",
+
   "itemgroup.oceansurvival.pink_garnet_items": "Pink Garnet Items",
-  "itemgroup.oceansurvival.pink_garnet_blocks": "Pink Garnet Blocks"
+  "itemgroup.oceansurvival.pink_garnet_blocks": "Pink Garnet Blocks",
+
+  "tooltip.oceansurvival.magic_block.tooltip": "This block is very, very §9MAGICAL§r",
+  "tooltip.oceansurvival.chisel.shift_down": "This item chisels blocks into bricks!",
+  "tooltip.oceansurvival.chisel": "Press §eShift§r for more Information!",
+  "tooltip.oceansurvival.cauliflower.tooltip": "This is delicious!"
 }

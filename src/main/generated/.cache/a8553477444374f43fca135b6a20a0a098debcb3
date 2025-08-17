@@ -1,0 +1,7 @@
+// 1.21.1	2025-08-17T16:04:45.8108485	Ocean Survival/Tags for minecraft:block
+590b3a2cb92acc7e7a32c73e73194290ea37ff88 data\minecraft\tags\block\fences.json
+9335670b060078ae9587315afa82a9bac7f3cebe data\minecraft\tags\block\needs_diamond_tool.json
+3d7da3905832405a8c3a520df5951ab9dacc42ac data\minecraft\tags\block\fence_gates.json
+3a117fbb83250682f6d343765ef294276fc263ae data\minecraft\tags\block\needs_iron_tool.json
+b0bdf56eb777161e7e6a8004f71399e8ea460594 data\minecraft\tags\block\mineable\pickaxe.json
+45168ba495b75ac6b04cf9f87f481ee92faf1dd8 data\minecraft\tags\block\walls.json

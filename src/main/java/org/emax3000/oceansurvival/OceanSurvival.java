@@ -1,6 +1,7 @@
 package org.emax3000.oceansurvival;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.registry.FuelRegistry;
 import org.emax3000.oceansurvival.block.ModBlocks;
 import org.emax3000.oceansurvival.item.ModItemGroups;
 import org.emax3000.oceansurvival.item.ModItems;
@@ -17,5 +18,7 @@ public class OceanSurvival implements ModInitializer {
 
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
+
+		FuelRegistry.INSTANCE.add(ModItems.STARLIGHT_ASHES, 600);
 	}
 }
